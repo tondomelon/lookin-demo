@@ -89,7 +89,7 @@ button { cursor: pointer; }
 .gallery-heading h2 { flex: 1; }
 .gallery-heading button { background: white; border: 1px solid var(--border); border-radius: 50%; width: 40px; height: 40px; display: grid; place-items: center; }
 .gallery-heading button:active { background: var(--accent); }
-.gallery-heading [data-step="1"] img { transform: rotate(180deg); }
+.gallery-heading [data-step="1"] .icon { transform: rotate(180deg); }
 .gallery-count { min-width: 38px; text-align: center; font-variant-numeric: tabular-nums; color: var(--muted); font-size: 13px; }
 .gallery-strip {
   display: flex;

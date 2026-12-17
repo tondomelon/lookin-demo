@@ -30,6 +30,11 @@ function escapeHtml(value) {
 }
 
 function icon(name, size = 20) {
+  if (name === "back") {
+    return `<svg class="icon" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M19 12H5M12 5L5 12L12 19" stroke="#1e1e1e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>`;
+  }
   return `<img class="icon" src="assets/${name}.svg" alt="" width="${size}" height="${size}">`;
 }
 
